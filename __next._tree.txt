@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/1fee863fcd2c0022.css","style"]
 :HL["/fonts/inter-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["https://assets.calendly.com/assets/external/widget.css","style"]
-0:{"buildId":"RrqVTfbMrD6VQrsR-AN03","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"wbwCLO2j1YYzG_8yhSPZD","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
