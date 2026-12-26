@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.140 --> 00:00:01.012
+Nel dettaglio.
+
+00:00:01.120 --> 00:00:03.254
+Dietro ogni mappa c'è un guardrail.
+
+00:00:03.580 --> 00:00:05.974
+Prendiamo le fatture fornitori in Northline.
+
+00:00:06.080 --> 00:00:09.604
+640 al mese. Il 18% richiede rilavorazione.
+
+00:00:10.000 --> 00:00:14.505
+Prima che un'IA veda un file,
+Nexus pseudonimizza i dati personali in locale.
+
+00:00:14.620 --> 00:00:17.277
+Nomi, email e telefoni
+restano nel tuo vault locale.
+
+00:00:17.720 --> 00:00:19.985
+Interroga il Copilot su tutte le fonti.
+
+00:00:20.100 --> 00:00:23.841
+Cita ogni file e individua
+contraddizioni prima di decidere.
+
+00:00:24.220 --> 00:00:27.210
+Ogni metrica gira in codice, mai in un LLM.
+
+00:00:27.300 --> 00:00:30.803
+17 metodologie.
+Proiezioni conservative.
+
+00:00:31.220 --> 00:00:34.139
+Le SOP approvate partono tramite n8n.
+
+00:00:34.240 --> 00:00:37.196
+Il team conferma con un solo
+link, senza bisogno di login.
+
+00:00:37.520 --> 00:00:39.742
+I Release Gate bloccano i rilasci non sicuri.
+
+00:00:39.850 --> 00:00:44.508
+I report sono sigillati con SHA-256,
+sorvegliati da 7 circuit breaker.
+
+00:00:44.920 --> 00:00:46.169
+IA trasparente.
+
+00:00:46.280 --> 00:00:47.627
+Costruita per essere auditata.

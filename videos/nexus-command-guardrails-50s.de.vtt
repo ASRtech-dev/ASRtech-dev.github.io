@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.140 --> 00:00:01.012
+Im Detail.
+
+00:00:01.120 --> 00:00:03.254
+Hinter jeder Prozesskarte steht ein Guardrail.
+
+00:00:03.580 --> 00:00:05.974
+Beispiel: Lieferantenrechnungen bei Northline.
+
+00:00:06.080 --> 00:00:09.604
+640 pro Monat. 18 % erfordern Nacharbeit.
+
+00:00:10.000 --> 00:00:14.505
+Bevor eine KI eine Datei sieht,
+pseudonymisiert Nexus personenbezogene Daten lokal.
+
+00:00:14.620 --> 00:00:17.277
+Namen, E-Mails und Telefonnummern
+bleiben in Ihrem lokalen Tresor.
+
+00:00:17.720 --> 00:00:19.985
+Fragen Sie den Copilot über alle Quellen hinweg.
+
+00:00:20.100 --> 00:00:23.841
+Er zitiert jede Datei und erkennt
+Widersprüche vor Ihrer Entscheidung.
+
+00:00:24.220 --> 00:00:27.210
+Jede Kennzahl läuft deterministisch im Code, nie im LLM.
+
+00:00:27.300 --> 00:00:30.803
+17 Methodiken.
+Konservative Projektionen.
+
+00:00:31.220 --> 00:00:34.139
+Freigegebene SOPs werden über n8n verteilt.
+
+00:00:34.240 --> 00:00:37.196
+Mitarbeitende bestätigen per
+Einzel-Link – ohne Login.
+
+00:00:37.520 --> 00:00:39.742
+Release Gates blockieren unsichere Rollouts.
+
+00:00:39.850 --> 00:00:44.508
+Berichte werden mit SHA-256 versiegelt
+und von 7 Circuit Breakern überwacht.
+
+00:00:44.920 --> 00:00:46.169
+Transparente KI.
+
+00:00:46.280 --> 00:00:47.627
+Gebaut für Audits.
