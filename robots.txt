@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://asrtech-dev.github.io/sitemap.xml
