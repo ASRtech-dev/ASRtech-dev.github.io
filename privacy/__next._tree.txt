@@ -1,3 +1,3 @@
-:HL["/_next/static/chunks/6da9915136b80b0c.css","style"]
+:HL["/_next/static/chunks/3dabee7b9cbacd94.css","style"]
 :HL["/fonts/ibm-plex-sans-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
-0:{"buildId":"RIpBdcCvDbOJTMtkt2jbD","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"privacy","paramType":null,"paramKey":"privacy","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"0QHOkMhDCIWNA2tssYF1k","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"privacy","paramType":null,"paramKey":"privacy","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
