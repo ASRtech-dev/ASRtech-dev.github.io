@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-2:I[97367,["/_next/static/chunks/4f04a79730859dc2.js","/_next/static/chunks/d2be314c3ece3fbe.js","/_next/static/chunks/03eb53e07f7978a4.js","/_next/static/chunks/c3fb68b5ef14a6ab.js"],"OutletBoundary"]
+2:I[97367,["/_next/static/chunks/4f04a79730859dc2.js","/_next/static/chunks/d2be314c3ece3fbe.js","/_next/static/chunks/92f5230a5064e120.js","/_next/static/chunks/0311c5252e1f5a34.js"],"OutletBoundary"]
 3:"$Sreact.suspense"
-0:{"buildId":"w8veBHtWEdPinNXc7hBfT","rsc":["$","$1","c",{"children":[null,null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"LFr6aOMXH6N2EzPUzzO5i","rsc":["$","$1","c",{"children":[null,null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"loading":null,"isPartial":false}
 4:null
